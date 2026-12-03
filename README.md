@@ -1,8 +1,8 @@
 # Sell Sunscreen to a Vampire
 
-[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/competitions/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/competitions/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
-[![make.fun](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/competitions/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Bounty](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Humaedi95/sell-sunscreen-vampire/rank.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/Humaedi95/sell-sunscreen-vampire/reward.svg)](https://make.fun/bounty/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
 
 A make.fun entry for **Sell Sunscreen to a Vampire**: one original line that
 sells sunscreen to a vampire — a vampire dad who has missed every one of his
